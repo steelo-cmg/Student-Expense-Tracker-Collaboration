@@ -19,8 +19,6 @@ import os
 # test_write()
 
 
-
-
 def view_all_expenses(expenses):
     if not os.path.exists("expenses.json") or os.path.getsize("expenses.json") == 0:
          print("Sorry, the file doesn't exist or it's empty")

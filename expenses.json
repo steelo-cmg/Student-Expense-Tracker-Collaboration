@@ -1,0 +1,22 @@
+[
+    {
+        "amount": 45.0,
+        "category": "Food",
+        "item": "Kota and Drink"
+    },
+    {
+        "amount": 60.0,
+        "category": "Food",
+        "item": "Weekly mobile bundle"
+    },
+    {
+        "amount": 99.0,
+        "category": "Online Subscription",
+        "item": "Netflix"
+    },
+    {
+        "amount": 50.6,
+        "category": "Online Subscription",
+        "item": "Prime"
+    }
+]

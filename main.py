@@ -1,6 +1,7 @@
 from expenses import load_expenses, add_expenses
 from summary import view_all_expenses, category_breakdown, check_budget
 
+
 def main():
     expenses = load_expenses()
     budget_limit = 500.0 # Example weekly student budget in Rands
@@ -16,7 +17,7 @@ def main():
         try:
             choice = int(input("Choose an option (1-5): "))
             if choice == 1:
-               add_expenses(expenses)
+                add_expenses(expenses)
             elif choice == 2:
                 view_all_expenses(expenses)
             elif choice == 3:
@@ -30,5 +31,6 @@ def main():
                 print("Invalid option. Please enter 1-5.")
         except ValueError:
             print("Please enter a valid option.")
+
 
 main()

@@ -5,7 +5,6 @@ import json
 import summary
 
 
-
 def load_expenses():
     '''
     This function only reads and returns the data inside the
