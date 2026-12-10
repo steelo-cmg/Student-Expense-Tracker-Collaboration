@@ -20,16 +20,17 @@ import os
 
 
 
+
 def view_all_expenses(expenses):
-    if not os.path.exists(expenses) or os.path.getsize(expenses) == 0:
+    if not os.path.exists("expenses.json") or os.path.getsize("expenses.json") == 0:
          print("Sorry, the file doesn't exist or it's empty")
          return
-    with open(expenses, "r", encoding="utf-8") as file:
+    with open("expenses.json", "r", encoding="utf-8") as file:
         data = json.load(file)
 
         
         
-
+    
     for number, item in enumerate(data, start=1):
         print(f'{number}. [{item["category"]}] R{item["amount"]:.2f} - {item["item"]}')
 
@@ -41,7 +42,7 @@ def category_breakdown(expenses):
 
    
     
-    with open(expenses, "r", encoding="utf-8") as file:
+    with open("expenses.json", "r", encoding="utf-8") as file:
             data = json.load(file)
             
     summary = {}
@@ -56,7 +57,7 @@ def category_breakdown(expenses):
 def  check_budget(expenses, limit):
       total = 0
       
-      with open(expenses, "r", encoding="utf-8") as file:
+      with open("expenses.json", "r", encoding="utf-8") as file:
              data = json.load(file)
              for item in data:
                 total += item["amount"]
@@ -72,6 +73,6 @@ def  check_budget(expenses, limit):
     
 
 # view_all_expenses("expenses.json")
-category_breakdown("expenses.json")
+# category_breakdown("expenses.json")
 
 # check_budget("expenses.json", 300)
